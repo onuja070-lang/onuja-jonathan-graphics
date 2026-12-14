@@ -187,6 +187,26 @@
             .chat-form button { min-height: 44px; padding: 0 10px; font-size: 14px; }
         }
         @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    
+    :root { --paper:#f5f2e9; --ink:#191a16; --muted:#707066; --line:#d8d5c9; --green:#24513d; --lime:#d8ff46; --serif:'Playfair Display', Georgia, serif; --sans:'DM Sans','Segoe UI',sans-serif; }
+    body { background:var(--paper); color:var(--ink); }
+    .wrap { width:min(1240px,calc(100% - 64px)); }
+    .topbar { height:82px; border-bottom:1px solid var(--ink); }
+    .wordmark { font-size:17px; font-weight:700; letter-spacing:-.4px; } .wordmark span { color:var(--green); } .nav { gap:28px; }
+    .nav-cta,.button-primary { border-radius:100px; background:var(--ink); box-shadow:4px 4px 0 var(--lime); transition:transform .2s ease,box-shadow .2s ease; } .nav-cta:hover,.button-primary:hover { transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--lime); }
+    .hero { grid-template-columns:1.08fr .92fr; gap:38px; padding:76px 0 84px; } .eyebrow { color:var(--green); font-weight:700; letter-spacing:1.5px; }
+    h1 { font-size:clamp(54px,7vw,98px); line-height:.97; letter-spacing:-3px; font-weight:600; } h1 em { color:var(--green); } .hero-copy { max-width:440px; font-size:16px; line-height:1.8; }
+    .hero-art { min-height:440px; border-radius:48% 48% 3px 3px; background:var(--lime); transform:rotate(1.5deg); box-shadow:12px 12px 0 var(--green); } .hero-art img { min-height:440px; }
+    .hero-stamp { width:116px; height:116px; right:12px; bottom:12px; background:var(--lime); font-weight:700; transform:rotate(11deg); box-shadow:4px 4px 0 var(--ink); }
+    .section-head { border-top:2px solid var(--ink); padding:28px 0 24px; } h2 { font-size:clamp(38px,5vw,58px); letter-spacing:-1.6px; } .filter-button { border-radius:100px; padding:9px 15px; }
+    .gallery { grid-template-columns:repeat(12,1fr); gap:28px 20px; } .project:nth-child(3n+1) { grid-column:span 7; } .project:nth-child(3n+2) { grid-column:span 5; } .project:nth-child(3n) { grid-column:span 6; }
+    .project-image { aspect-ratio:1.35; border-radius:3px 36px 3px 3px; background:#e4e0d4; } .project:nth-child(3n+2) .project-image { border-radius:36px 3px 3px 3px; } .project-image img { transition:transform .55s cubic-bezier(.2,.7,.2,1); } .project:hover .project-image img { transform:scale(1.05) rotate(-1deg); } .project-title { font-family:var(--serif); font-size:18px; }
+    .owner-section,.customer-section { border-top:2px solid var(--ink); padding:56px 0 72px; } .owner-copy h2 { font-size:clamp(40px,5vw,60px); } .field input,.field select,.field textarea,.chat-input { border:1px solid var(--ink); border-radius:8px; background:#fffdf7; padding:13px 14px; }
+    .chat-launcher { border-radius:100px; background:var(--green); box-shadow:4px 4px 0 var(--lime); } .chat-panel { border:1px solid var(--ink); border-radius:14px; overflow:hidden; background:#fffdf7; box-shadow:8px 8px 0 var(--lime); } .chat-head { background:var(--green); } .site-footer { border-top:2px solid var(--ink); padding:24px 0 32px; }
+    body.account-required .customer-section { background:var(--paper); } body.account-required .customer-section .owner-copy h2 { color:var(--green); }
+    @media(max-width:760px) { .wrap{width:min(100% - 36px,600px)} .hero{grid-template-columns:1fr;gap:38px;padding:48px 0 56px} h1{font-size:clamp(48px,12vw,76px)} .hero-art,.hero-art img{min-height:320px} .gallery{grid-template-columns:repeat(2,1fr);gap:22px 14px} .project:nth-child(n){grid-column:span 1} .project-image{aspect-ratio:1.08} .section-head{align-items:flex-start;flex-direction:column;gap:18px} }
+    @media(max-width:430px) { .wrap{width:calc(100% - 30px)} .gallery{grid-template-columns:1fr} .project:nth-child(n){grid-column:1} .project-image{aspect-ratio:1.3} .hero-art,.hero-art img{min-height:280px} }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important} }
     </style>
 </head>
 <body class="account-required">
